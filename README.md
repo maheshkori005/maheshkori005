@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# 👋 Hi, I'm Mahesh Kori
+#  I'm Mahesh Kori
 
 ### Commercial Operations | MIS Reporting | Logistics & Supply Chain | Data Analytics
 

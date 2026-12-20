@@ -8,6 +8,20 @@
 
 ---
 
+## 🤝 Connect With Me
+
+<p>
+<a href="https://linkedin.com/in/mahesh-kori-353a7a286">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:maheshkori005@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+
 ## 🙋‍♂️ About Me
 
 I'm a BCA graduate from **Makhanlal Chaturvedi National University, Bhopal**, with practical experience in Plant Operations, Logistics Coordination, RFID Tag Mapping and operational reporting.

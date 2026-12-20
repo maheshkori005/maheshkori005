@@ -7,7 +7,16 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Commercial+Operations+Professional;MIS+%26+Reporting+Enthusiast;Logistics+%26+Supply+Chain;Always+Learning+and+Growing" />
 </p>
+## 🤝 Connect With Me
 
+<p>
+  <a href="https://linkedin.com/in/mahesh-kori-353a7a286">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:maheshkori005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 ---
 
 ## 🙋‍♂️ About Me
@@ -109,16 +118,7 @@ I'm building practical projects to strengthen my Commercial MIS and Data Analyti
 
 ---
 
-## 🤝 Connect With Me
 
-<p>
-  <a href="https://linkedin.com/in/mahesh-kori-353a7a286">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:maheshkori005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
 
 ---
 

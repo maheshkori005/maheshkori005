@@ -94,21 +94,19 @@ Currently working with **TDS Placements & Services Pvt. Ltd.**, deployed at **AC
 
 ---
 
----
-
 ## 🤝 Connect With Me
 
 <p>
 <a href="https://linkedin.com/in/mahesh-kori-353a7a286">
-<a href="mailto:maheshkori005@gmail.com">
+
 </a>
+<a href="mailto:maheshkori005@gmail.com">
+
 </a>
 </p>
 
 ---
 
-
----
 
 <p align="center">
   <b>💡 LEARN | SOLVE | GROW</b>

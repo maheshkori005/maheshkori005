@@ -84,15 +84,6 @@ Currently working with **TDS Placements & Services Pvt. Ltd.**, deployed at **AC
 
 ---
 
-## 📚 Currently Learning
-
-- Advanced Microsoft Excel
-- SQL & Database Management
-- Power BI & Dashboard Development
-- Data Analysis & Business Reporting
-
----
-
 ## 🎯 Career Interests
 
 - Commercial Operations

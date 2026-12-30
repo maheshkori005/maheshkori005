@@ -27,7 +27,7 @@ Currently associated with **TDS Placements & Services Pvt. Ltd.**, deployed at *
 
 ## 💼 Professional Experience
 
-**RFID Tag Mapping – Plant Operations & Logistics**
+**Plant Operations & Logistics**
 
 TDS Placements & Services Pvt. Ltd.  
 ACC Cement (Adani Group), Kymore Plant

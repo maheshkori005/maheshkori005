@@ -58,10 +58,12 @@ ACC Cement (Adani Group), Kymore Plant
 ## 📂 Featured Projects
 
 🌍 1. Global Logistics & Distribution Analytics
+
 **Tools:** PostgreSQL | Power BI | 
 
 
 🚕 2. OLA Ride Booking Analysis Dashboard
+
 **Tools:** Excel | SQL | Power BI
 
 

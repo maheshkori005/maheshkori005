@@ -57,14 +57,13 @@ ACC Cement (Adani Group), Kymore Plant
 
 ## 📂 Featured Projects
 
-### 📊 Plant Operations Dashboard
-Power BI dashboard for daily dispatch and plant operational performance.
+🌍 1. Global Logistics & Distribution Analytics
+**Tools:** PostgreSQL | Power BI | 
 
-### 🚛 Cement Plant Logistics Management
-Vehicle movement and cement dispatch analytics.
 
-### 🌍 Global Logistics & Distribution Analytics
-SQL and Power BI sales and distribution analysis.
+🚕 2. OLA Ride Booking Analysis Dashboard
+**Tools:** Excel | SQL | Power BI
+
 
 [Explore My GitHub Projects →](https://github.com/maheshkori005?tab=repositories)
 

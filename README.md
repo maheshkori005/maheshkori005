@@ -1,98 +1,113 @@
 # 👋 Hi, I'm Mahesh Kori
 
-### Commercial Operations & MIS Reporting Executive
+### Commercial Operations | MIS Reporting | Plant Logistics | Data Analytics
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B82,100:007BFF&height=200&section=header&text=MAHESH%20KORI&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Commercial%20Operations%20%7C%20MIS%20Reporting&descAlignY=58&descSize=17" width="100%"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=258BFF&center=true&vCenter=true&width=650&lines=Commercial+Operations+Professional;MIS+Reporting+%26+Data+Analytics;Plant+Logistics+%26+RFID+Operations;Always+Learning+%2C+Always+Growing" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Commercial+Operations+Professional;MIS+Reporting+%26+Data+Management;SAP+%26+Plant+Operations+Support;Always+Learning+%26+Growing" />
+  <a href="https://github.com/maheshkori005">
+    <img src="https://img.shields.io/badge/GitHub-MaheshKori-0A66C2?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/mahesh-kori-353a7a286/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm **Mahesh Kori**, a Commercial Operations & MIS Reporting Executive passionate about operational efficiency, reporting, data management, and business process improvement.
+I'm a BCA graduate with practical experience in **Plant Operations, Commercial Operations, RFID Management, Logistics Coordination and MIS Reporting**.
 
-- 📊 Interested in MIS Reporting and Data Analysis.
-- 💻 Experienced in Microsoft Excel and operational reporting.
-- 🏭 Interested in Plant Operations and Logistics Management.
-- ⚙️ Familiar with SAP coordination and RFID Tag Mapping.
-- 📈 Focused on improving operational accuracy and efficiency.
-- 🌱 Continuously learning new technologies and professional skills.
+Currently working with TDS Placements & Services Pvt. Ltd., deployed at **ACC Cement (Adani Group), Kymore Plant**.
 
----
+My work involves:
+- RFID tag mapping and vehicle movement management.
+- FIRLO application and plant automation support.
+- Cement dispatch and weighbridge coordination.
+- Daily operational reporting using Microsoft Excel.
+- Coordinating with SAP, IT and automation teams for system issues.
 
-## 🛠️ Skills & Expertise
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MIS_Reporting-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SAP-0FA3E8?style=for-the-badge&logo=sap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data_Management-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Logistics-0F766E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/RFID_Mapping-7C3AED?style=for-the-badge"/>
-</p>
+My career goal is to grow in **Commercial Operations, Commercial MIS & Reporting, and Logistics & Supply Chain**.
 
 ---
 
-## 💼 Professional Expertise
+## 💻 Technical Skills
 
-| Area | Expertise |
+| Category | Skills |
 |---|---|
-| Commercial Operations | Operational coordination |
-| MIS Reporting | Daily reports and data records |
-| Microsoft Excel | Data handling and reporting |
-| SAP Coordination | Application and operational support |
-| Plant Operations | Process and workflow support |
-| Logistics | Cement dispatch and weighbridge operations |
-| RFID Mapping | Vehicle tag allocation and mapping |
+| MIS & Reporting | Microsoft Excel, Daily MIS |
+| Data Analytics | SQL, Power BI |
+| Plant Operations | RFID, Vehicle Movement |
+| Applications | FIRLO |
+| ERP Coordination | SAP Issue Coordination |
+| Reporting | Dispatch Reports, Data Validation |
 
 ---
 
-## 📂 Featured Projects
+## 📊 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/maheshkori005?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Projects-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+### 1. Plant Operations Dashboard
+Power BI dashboard for monitoring plant dispatch and operational performance.
 
-Check out my repositories for projects, practical work, and technical learning.
+### 2. Cement Plant Logistics Management
+Logistics analytics project focused on vehicle movement and dispatch data.
+
+### 3. Global Logistics & Distribution Analytics
+SQL and Power BI project exploring sales, orders, products and distribution performance.
+
+**Explore my repositories:**  
+https://github.com/maheshkori005?tab=repositories
 
 ---
 
-## 📊 GitHub Statistics
+## 🎓 Education
+
+**Bachelor of Computer Applications (BCA)**
+
+Makhanlal Chaturvedi National University, Bhopal
+
+- Completed: July 2026
+- CGPA: 7.03
+
+---
+
+## 📈 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maheshkori005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshkori005&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maheshkori005&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maheshkori005&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+## 🌌 3D Contribution Graph
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=maheshkori005&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-<p align="center">
-  <a href="https://github.com/maheshkori005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+I'm interested in connecting with professionals and exploring opportunities in:
+
+- Commercial Operations
+- Commercial MIS & Reporting
+- Logistics & Supply Chain
+- Operations Analytics
+
+📧 Email: maheshkori005@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/mahesh-kori-353a7a286/
+
+🐙 GitHub: https://github.com/maheshkori005
+
+---
 
 <p align="center">
-  ### ⭐ Thanks for visiting my profile!
-  **Learning • Improving • Growing**
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:007BFF,50:0F3B82,100:020617&height=100&section=footer"/>
+  <b>LEARN • SOLVE • GROW</b>
+  <br>
+  Building skills, solving problems and growing every day.
 </p>
